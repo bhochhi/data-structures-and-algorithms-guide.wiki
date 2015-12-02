@@ -15,14 +15,17 @@ What is Abstract Data Types(ADT)?
 What are different types of Data Structure?
 ===
 
-What is Data Model and how its related to Data Structure?
+What is Data Model and how it is related to Data Structure?
 ===
 
 
 What is Algorithms?
 ===
 
+
 What is Big-O Complexities?
 ===
 
-What 
+What are various popular algoirthms?
+===
+
