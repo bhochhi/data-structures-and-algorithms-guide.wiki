@@ -21,3 +21,8 @@ What is Data Model and how its related to Data Structure?
 
 What is Algorithms?
 ===
+
+What is Big-O Complexities?
+===
+
+What 
